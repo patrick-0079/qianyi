@@ -34,3 +34,7 @@ Software architecture description
 4.  The most valuable open source project [GVP](https://gitee.com/gvp)
 5.  The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
 6.  The most popular members  [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+
+## License
+
+The original code in this project is licensed under [MITNC-1.0](LICENSE). Bootstrap, normalize.css and jQuery retain their own licenses. Images and playlist content belong to their respective rights holders.
